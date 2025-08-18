@@ -2,7 +2,7 @@
 <a href="https://malun22.github.io/simtalk-styleguide/simtalkguide.html" targe="_blank">SimTalk Styleguide</a>
 </h1>
 
-<h4 align="center">SimTalk is a programming language developed by Siemens AG primarily utilized to extend the functionality of Tecnomatix Plant Simulation. It’s important to note that this document is neither affiliated with Siemens AG nor an official release. The guide draws inspiration from the official documentation and example models provided by Siemens AG. With the introduction of SimTalk 2.0, significant changes have been implemented, detailed in the release notes accessible here. SimTalk 2.0 introduces simplified formatting and reduced code, which is why this style guide pertains specifically to version 2.0.</h4>
+<h4 align="center">An opinionated styleguide for the scripting language SimTalk used in Tecnomatix Plant Simulation.</h4>
 
 <p align="center">
   <a href="#further-documentation">Further documentation</a> •
