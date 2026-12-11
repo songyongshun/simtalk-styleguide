@@ -6,8 +6,9 @@
 * [2.1 Default Parameter Values](#s2.1-default-parameter-values)
 * [2.2 Referenced Parameters](#s2.2-referenced-parameters)
 * [2.3 True/False Evaluations](#s2.3-true-false-evaluations)
-* [2.4 Strings](#s2.4-strings)
-* [2.5 Parentheses](#s2.5-parentheses)
+* [2.4 Integer Operators (div, mod)](#s2.4-integer-operators)
+* [2.5 Strings](#s2.5-strings)
+* [2.6 Parentheses](#s2.6-parentheses)
 
 - [3 SimTalk Style Rules](#s2-simtalk-style-rules)
 
@@ -76,9 +77,35 @@ elseif isObject(truck) = true
 end
 ```
 
-<a id="s2.4-strings"></a>
+<a id="s2.4-integer-operators"></a>
 
-### 2.4 Strings
+### 2.4 Integer Operators (div, mod)
+
+SimTalk 2.0 provides dedicated integer operators for division and modulo. Integer division uses `div`, and the remainder (modulo) uses `mod`. The `%` operator is **not** available in SimTalk 2.0; always use `mod` for remainder calculations.
+
+Relevant integer operators include: `+`, `–`, `*`, `+=`, `–=`, `*=`, `div`, `mod`.
+
+Examples:
+- `10 mod 3` gives `1`
+- `11 mod 3` gives `2`
+- `12 mod 3` gives `0`
+- `10 div 3` gives `3`
+- `11 div 3` gives `3`
+- `12 div 3` gives `4`
+
+```Yes:
+var result : integer := 10 mod 3  // result = 1
+var quotient : integer := 10 div 3  // quotient = 3
+```
+
+```No:
+// % is not a valid operator in SimTalk 2.0
+var result : integer := 10 % 3
+```
+
+<a id="s2.5-strings"></a>
+
+### 2.5 Strings
 
 Utilize the `to_str()` method for string formatting, even when all parameters are strings. Concatenating two strings with the + operator is permissible. Avoid exceeding this method of string concatenation.
 
@@ -93,9 +120,9 @@ No:
 x = “root.” + objectName + “.stats”
 ```
 
-<a id="s2.5-parentheses"></a>
+<a id="s2.6-parentheses"></a>
 
-### 2.5 Parentheses
+### 2.6 Parentheses
 
 In SimTalk, parentheses aren't mandatory for method calls when no parameters are passed. However, they should be employed for methods that don't function like attributes. Even if the method executes code, it's treated as an attribute when used in this manner.
 
